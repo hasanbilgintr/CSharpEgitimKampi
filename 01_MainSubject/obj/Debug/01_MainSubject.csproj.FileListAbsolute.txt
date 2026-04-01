@@ -1,0 +1,15 @@
+C:\Users\hasan\source\repos\CSharpEgitimKampi\01_MainSubject\bin\Debug\01_MainSubject.exe.config
+C:\Users\hasan\source\repos\CSharpEgitimKampi\01_MainSubject\bin\Debug\01_MainSubject.exe
+C:\Users\hasan\source\repos\CSharpEgitimKampi\01_MainSubject\bin\Debug\01_MainSubject.pdb
+C:\Users\hasan\source\repos\CSharpEgitimKampi\01_MainSubject\obj\Debug\01_MainSubject.csproj.AssemblyReference.cache
+C:\Users\hasan\source\repos\CSharpEgitimKampi\01_MainSubject\obj\Debug\01_MainSubject.csproj.CoreCompileInputs.cache
+C:\Users\hasan\source\repos\CSharpEgitimKampi\01_MainSubject\obj\Debug\01_MainSubject.exe
+C:\Users\hasan\source\repos\CSharpEgitimKampi\01_MainSubject\obj\Debug\01_MainSubject.pdb
+C:\Users\hasan\Projects\VisualStudioProjets\MuratYucedagEgitim\CSharpEgitimKampi\01_MainSubject\bin\Debug\01_MainSubject.exe.config
+C:\Users\hasan\Projects\VisualStudioProjets\MuratYucedagEgitim\CSharpEgitimKampi\01_MainSubject\bin\Debug\01_MainSubject.exe
+C:\Users\hasan\Projects\VisualStudioProjets\MuratYucedagEgitim\CSharpEgitimKampi\01_MainSubject\bin\Debug\01_MainSubject.pdb
+C:\Users\hasan\Projects\VisualStudioProjets\MuratYucedagEgitim\CSharpEgitimKampi\01_MainSubject\obj\Debug\01_MainSubject.csproj.AssemblyReference.cache
+C:\Users\hasan\Projects\VisualStudioProjets\MuratYucedagEgitim\CSharpEgitimKampi\01_MainSubject\obj\Debug\01_MainSubject.exe.config
+C:\Users\hasan\Projects\VisualStudioProjets\MuratYucedagEgitim\CSharpEgitimKampi\01_MainSubject\obj\Debug\01_MainSubject.csproj.CoreCompileInputs.cache
+C:\Users\hasan\Projects\VisualStudioProjets\MuratYucedagEgitim\CSharpEgitimKampi\01_MainSubject\obj\Debug\01_MainSubject.exe
+C:\Users\hasan\Projects\VisualStudioProjets\MuratYucedagEgitim\CSharpEgitimKampi\01_MainSubject\obj\Debug\01_MainSubject.pdb

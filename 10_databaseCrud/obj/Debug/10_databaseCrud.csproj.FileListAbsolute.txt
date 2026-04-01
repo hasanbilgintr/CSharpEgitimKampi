@@ -1,0 +1,8 @@
+C:\Users\hasan\Projects\VisualStudioProjets\MuratYucedagEgitim\CSharpEgitimKampi\10_databaseCrud\bin\Debug\10_databaseCrud.exe.config
+C:\Users\hasan\Projects\VisualStudioProjets\MuratYucedagEgitim\CSharpEgitimKampi\10_databaseCrud\bin\Debug\10_databaseCrud.exe
+C:\Users\hasan\Projects\VisualStudioProjets\MuratYucedagEgitim\CSharpEgitimKampi\10_databaseCrud\bin\Debug\10_databaseCrud.pdb
+C:\Users\hasan\Projects\VisualStudioProjets\MuratYucedagEgitim\CSharpEgitimKampi\10_databaseCrud\obj\Debug\10_databaseCrud.csproj.AssemblyReference.cache
+C:\Users\hasan\Projects\VisualStudioProjets\MuratYucedagEgitim\CSharpEgitimKampi\10_databaseCrud\obj\Debug\10_databaseCrud.csproj.CoreCompileInputs.cache
+C:\Users\hasan\Projects\VisualStudioProjets\MuratYucedagEgitim\CSharpEgitimKampi\10_databaseCrud\obj\Debug\10_databaseCrud.exe
+C:\Users\hasan\Projects\VisualStudioProjets\MuratYucedagEgitim\CSharpEgitimKampi\10_databaseCrud\obj\Debug\10_databaseCrud.pdb
+C:\Users\hasan\Projects\VisualStudioProjets\MuratYucedagEgitim\CSharpEgitimKampi\10_databaseCrud\obj\Debug\10_databaseCrud.exe.config
